@@ -57,7 +57,7 @@ function buildErrorTrie(
 
   const trie: $NonMaybeType<RelayErrorTrie> = new Map();
   // eslint-disable-next-line no-unused-vars
-  ERRORS: for (const {path, locations: _, ...error} of errors) {
+  ERRORS: for (const {path, locations, extensions: _, ...error} of errors) {
     if (path == null) {
       continue;
     }

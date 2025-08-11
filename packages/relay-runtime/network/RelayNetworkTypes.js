@@ -38,6 +38,7 @@ export type PayloadError = interface {
   path?: Array<string | number>,
   // Not officially part of the spec, but used at Facebook
   severity?: 'CRITICAL' | 'ERROR' | 'WARNING',
+  +extensions?: PayloadExtensions,
 };
 
 export type PayloadExtensions = {[key: string]: mixed, ...};
